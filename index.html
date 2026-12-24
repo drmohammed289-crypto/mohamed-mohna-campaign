@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>د. محمد مهنى عبد التواب سعيد | نقابة المهن الزراعية بكفر الشيخ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #14532d;
+      --green-2: #166534;
+      --navy: #0f294a;
+      --gold: #d97706;
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .nav {
+      max-width: 1080px; margin: auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+    }
+    .brand { font-weight: 800; color: var(--green); font-size: 1rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; font-size: .92rem; }
+    .links a { text-decoration: none; color: var(--text); font-weight: 600; }
+    .links a:hover { color: var(--green); }
+    .container { max-width: 1080px; margin: auto; padding: 24px 18px 64px; }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--green));
+      color: #fff; border-radius: 20px; padding: 32px 24px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 24px; align-items: center;
+    }
+    .badge {
+      display: inline-block; background: rgba(255,255,255,.16);
+      padding: 6px 14px; border-radius: 999px; font-size: .85rem; margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(1.6rem, 3.5vw, 2.35rem); line-height: 1.35; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .btn {
+      display: inline-block; text-decoration: none; border: 0; cursor: pointer;
+      padding: 11px 18px; border-radius: 12px; font-family: inherit; font-weight: 700; font-size: .95rem;
+      transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: .95; }
+    .btn-gold { background: var(--gold); color: #fff; }
+    .btn-light { background: #fff; color: var(--navy); }
+    .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.75); }
+    .hero-card {
+      background: rgba(255,255,255,.1); border-radius: 16px; padding: 14px; text-align: center;
+    }
+    .hero-card img {
+      width: 100%; max-height: 320px; object-fit: cover; border-radius: 12px; background: #fff;
+    }
+    section {
+      margin-top: 26px; background: var(--card); border-radius: 18px;
+      padding: 24px; box-shadow: 0 6px 24px rgba(0,0,0,.04);
+    }
+    h2 { margin: 0 0 16px; color: var(--green); font-size: 1.35rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .grid-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .box {
+      border: 1px solid #e5e7eb; border-top: 4px solid var(--green-2);
+      border-radius: 14px; padding: 16px; background: #fafcfb;
+    }
+    .box h3 { margin: 0 0 8px; color: var(--navy); font-size: 1.05rem; }
+    .box p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .photo-card {
+      border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; background: #fafcfb;
+    }
+    .photo-card img {
+      width: 100%; height: 220px; object-fit: cover; display: block; cursor: pointer; background: #eef2f0;
+    }
+    .photo-card .cap { padding: 10px 12px; font-size: .88rem; color: var(--muted); font-weight: 600; }
+    .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .video-box { border: 1px solid #e5e7eb; border-radius: 14px; padding: 14px; background: #fafcfb; }
+    .video-box video, .video-box iframe {
+      width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: 0; background: #0f172a;
+    }
+    .centers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .chip { background: #dcfce7; color: var(--green); padding: 6px 12px; border-radius: 999px; font-size: .88rem; font-weight: 700; }
+    form { display: grid; gap: 12px; }
+    input, textarea {
+      width: 100%; padding: 11px 13px; border-radius: 10px; border: 1px solid #cbd5e1;
+      font-family: inherit; font-size: .95rem;
+    }
+    .note { color: var(--muted); font-size: .88rem; }
+    .cv-bar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+      background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 14px; padding: 16px; margin-top: 14px;
+    }
+    /* Lightbox لتكبير الصور */
+    .lightbox {
+      display: none; position: fixed; inset: 0; z-index: 50;
+      background: rgba(0,0,0,.85); align-items: center; justify-content: center; padding: 18px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 100%; max-height: 90vh; border-radius: 12px; }
+    footer { text-align: center; color: var(--muted); padding: 24px 18px 40px; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">د. محمد مهنى عبد التواب سعيد</div>
+      <nav class="links">
+        <a href="#pillars">الركائز</a>
+        <a href="#about">السيرة الذاتية</a>
+        <a href="#gallery">الصور والبنرات</a>
+        <a href="#videos">الفيديوهات</a>
+        <a href="#platform">البرنامج</a>
+        <a href="#contact">مقترحاتك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="badge">انتخابات نقابة المهن الزراعية • كفر الشيخ (فوق السن)</div>
+        <h1>الدكتور محمد مهنى عبد التواب سعيد</h1>
+        <p>باحث أول بمعهد بحوث الاقتصاد الزراعي – وحدة بحوث الاقتصاد الزراعي بكفر الشيخ. معاً .. من أجل مهنة زراعية أقوى وصوتك أمانة.</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="#platform">البرنامج الانتخابي</a>
+          <a class="btn btn-light" id="waHero" href="https://wa.me/201000000000" target="_blank" rel="noopener">تواصل واتساب</a>
+          <a class="btn btn-outline" href="#about">السيرة الذاتية (PDF)</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <!-- ارفع صورتك الشخصية باسم assets/hero-candidate.jpg -->
+        <img src="assets/hero-candidate.jpg" alt="الدكتور محمد مهنى عبد التواب سعيد" onerror="this.style.display='none'" />
+        <p class="note" style="color:#e5e7eb; margin:8px 0 0;">معكم .. لخدمة الزملاء والارتقاء بالعمل النقابي</p>
+      </div>
+    </section>
+
+    <section id="pillars">
+      <h2>الركائز النقابية للحملة</h2>
+      <div class="grid-4">
+        <div class="box">
+          <h3>حماية الحقوق والتمثيل المهني</h3>
+          <p>صوت نقابي قوي يدافع عن المهنة وأعضائها.</p>
+        </div>
+        <div class="box">
+          <h3>الشفافية والحوكمة النقابية</h3>
+          <p>قرارات واضحة وخدمات عادلة للجميع.</p>
+        </div>
+        <div class="box">
+          <h3>الحماية الاجتماعية والرعاية</h3>
+          <p>أولوية قصوى للمعاشات والصحة والتكافل.</p>
+        </div>
+        <div class="box">
+          <h3>التأهيل والاستقلالية المهنية</h3>
+          <p>تطوير مستمر للقدرات وصون لاستقلال النقابة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>السيرة الذاتية والخبرة</h2>
+      <p>باحث أول بمعهد بحوث الاقتصاد الزراعي (وحدة بحوث الاقتصاد الزراعي بكفر الشيخ)، يجمع بين الخبرة البحثية، دعم البحث العلمي الزراعي، والعمل الميداني لخدمة الزملاء والمزارعين.</p>
+      <div class="grid-4" style="margin-top:14px;">
+        <div class="box">
+          <h3>المؤهل والدرجة العلمية</h3>
+          <p>أضف هنا الدرجة العلمية والجامعة وسنة الحصول عليها.</p>
+        </div>
+        <div class="box">
+          <h3>العمل البحثي والمؤسسي</h3>
+          <p>باحث أول بمعهد بحوث الاقتصاد الزراعي – بكفر الشيخ.</p>
+        </div>
+        <div class="box">
+          <h3>المشاركات والميدان</h3>
+          <p>أضف هنا أبرز اللجان، الندوات، أو الدراسات التطبيقية.</p>
+        </div>
+      </div>
+      <div class="cv-bar">
+        <div>
+          <strong>ملف السيرة الذاتية الكامل (PDF)</strong>
+          <div class="note">ارفع ملفك في المستودع بالمسار: <code>assets/cv.pdf</code></div>
+        </div>
+        <a class="btn btn-gold" href="assets/cv.pdf" target="_blank" rel="noopener">عرض / تحميل السيرة الذاتية</a>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>معرض الصور والبنرات الانتخابية</h2>
+      <p class="note">ارفع صورك داخل مجلد <code>assets/</code> بنفس الأسماء التالية لتظهر تلقائيًا في المعرض:</p>
+      <div class="grid-gallery">
+        <div class="photo-card">
+          <img src="assets/poster-1.jpg" alt="بنر 1" onclick="openLightbox(this.src)" onerror="this.style.opacity='.35'" />
+          <div class="cap">assets/poster-1.jpg</div>
+        </div>
+        <div class="photo-card">
+          <img src="assets/poster-2.jpg" alt="بنر 2" onclick="openLightbox(this.src)" onerror="this.style.opacity='.35'" />
+          <div class="cap">assets/poster-2.jpg</div>
+        </div>
+        <div class="photo-card">
+          <img src="assets/poster-3.jpg" alt="بنر 3" onclick="openLightbox(this.src)" onerror="this.style.opacity='.35'" />
+          <div class="cap">assets/poster-3.jpg</div>
+        </div>
+        <div class="photo-card">
+          <img src="assets/field-1.jpg" alt="لقطة ميدانية" onclick="openLightbox(this.src)" onerror="this.style.opacity='.35'" />
+          <div class="cap">assets/field-1.jpg</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos">
+      <h2>مكتبة الفيديوهات</h2>
+      <div class="video-grid">
+        <div class="video-box">
+          <h3>فيديو الحملة (ملف MP4 من المستودع)</h3>
+          <video controls preload="metadata">
+            <source src="assets/campaign-video.mp4" type="video/mp4" />
+            ارفع الفيديو باسم <code>assets/campaign-video.mp4</code>.
+          </video>
+          <p class="note" style="margin-top:8px;">ملاحظة: يُفضّل رفع الفيديوهات الكبيرة على YouTube لتفادي حدود حجم ملفات GitHub.</p>
+        </div>
+        <div class="video-box">
+          <h3>فيديو عبر YouTube (موصى به للسرعة)</h3>
+          <!-- استبدل VIDEO_ID بمعرّف الفيديو الحقيقي على يوتيوب -->
+          <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="فيديو الحملة" allowfullscreen></iframe>
+          <p class="note" style="margin-top:8px;">غيّر <code>VIDEO_ID</code> في الكود إلى رابط التضمين الخاص بفيديو الحملة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform">
+      <h2>البرنامج الانتخابي ومراكز كفر الشيخ</h2>
+      <div class="grid-4">
+        <div class="box"><h3>خدمة الأعضاء والمزارعين</h3><p>تيسير الإجراءات وتقريب الخدمات النقابية لجميع الأعضاء.</p></div>
+        <div class="box"><h3>دعم البحث العلمي</h3><p>نقل التوصيات الاقتصادية والتطبيقية لخدمة الإنتاج الزراعي.</p></div>
+        <div class="box"><h3>تطوير المهنة</h3><p>تحسين أوضاع المهندسين في حدود اللوائح النقابية.</p></div>
+        <div class="box"><h3>زراعة أكثر إنتاجًا</h3><p>تعزيز الكفاءة الإنتاجية والتسويقية بالمحافظة.</p></div>
+      </div>
+      <div class="centers">
+        <span class="chip">كفر الشيخ</span><span class="chip">دسوق</span><span class="chip">فوة</span>
+        <span class="chip">مطوبس</span><span class="chip">قلين</span><span class="chip">سيدي سالم</span>
+        <span class="chip">بيلا</span><span class="chip">الحامول</span><span class="chip">الرياض</span><span class="chip">بلطيم</span>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>شارك نص الدعم</h2>
+      <input type="text" id="supporterName" placeholder="اكتب اسمك (مثال: م. أحمد حسن - مركز دسوق)" />
+      <div class="cta-row">
+        <button class="btn btn-gold" type="button" onclick="copySupport()">نسخ رسالة الدعم</button>
+      </div>
+      <p id="supportPreview" class="note" style="margin-top:10px;"></p>
+    </section>
+
+    <section id="contact">
+      <h2>صندوق مقترحات وشكاوى الأعضاء</h2>
+      <form onsubmit="sendWA(event)">
+        <input type="text" id="fName" required placeholder="الاسم الكامل" />
+        <input type="text" id="fCenter" required placeholder="المركز / الجهة" />
+        <textarea id="fMsg" rows="3" required placeholder="اكتب مقترحك أو سؤالك..."></textarea>
+        <button class="btn btn-gold" type="submit">إرسال عبر واتساب</button>
+      </form>
+      <p class="note" style="margin-top:12px;">ملاحظة: البيانات والوعود الانتخابية قابلة للتحديث وفق اللوائح النقابية والكشوف الرسمية.</p>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" src="" alt="معاينة الصورة" />
+  </div>
+
+  <footer>الموقع التعريفي لحملة د. محمد مهنى عبد التواب سعيد • نقابة المهن الزراعية بكفر الشيخ</footer>
+
+  <script>
+    const PHONE = "01121111040"; // غيّر الرقم لرقم الحملة الحقيقي (بدون +)
+    document.getElementById("waHero").href = `https://wa.me/${PHONE}`;
+
+    function openLightbox(src) {
+      if (!src) return;
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function copySupport() {
+      const name = document.getElementById("supporterName").value.trim() || "زميل مهنة زراعية";
+      const txt = `أدعم د. محمد مهنى عبد التواب سعيد لعضوية نقابة المهن الزراعية بكفر الشيخ (فوق السن) — ${name}. معاً .. من أجل مهنة زراعية أقوى.`;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt);
+      document.getElementById("supportPreview").textContent = "تم تجهيز/نسخ النص: " + txt;
+    }
+
+    function sendWA(e) {
+      e.preventDefault();
+      const n = document.getElementById("fName").value.trim();
+      const c = document.getElementById("fCenter").value.trim();
+      const m = document.getElementById("fMsg").value.trim();
+      const msg = encodeURIComponent(`الاسم: ${n}\nالمركز: ${c}\nالمقترح: ${m}`);
+      window.open(`https://wa.me/${PHONE}?text=${msg}`, "_blank", "noopener");
+    }
+  </script>
+</body>
+</html>
